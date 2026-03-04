@@ -1,0 +1,188 @@
+Create a functional MVP demo of a "Sistema de Turnos Online para Consultorios".
+
+You may choose the best technology stack in Replit.
+Prioritize simplicity, clarity and strong visual impact.
+
+⚠️ ALL visible interface text MUST be in Spanish.
+
+This is a SALES DEMO, not a production system.
+
+🎯 OBJECTIVE
+
+Build a multi-professional appointment system where:
+
+Each professional can log in
+
+Each professional sees only their own patients
+
+There is a shared waiting room screen
+
+When calling a patient:
+
+A sound plays
+
+A voice announces:
+"Paciente [Nombre], pasar al consultorio [Número o Profesional]"
+
+REQUIRED FEATURES
+1️⃣ LOGIN SYSTEM
+
+Route: /login
+
+Fields:
+
+Usuario
+
+Contraseña
+
+Botón: Iniciar sesión
+
+Use mock authentication.
+
+Create at least 2 demo professionals:
+
+Usuario: doctor1
+Contraseña: 1234
+Consultorio: 1
+
+Usuario: doctor2
+Contraseña: 1234
+Consultorio: 2
+
+2️⃣ PANEL DEL PROFESIONAL
+
+Route: /panel
+
+After login:
+
+Display:
+
+Nombre del profesional
+
+Número de consultorio
+
+Sections:
+
+Lista de pacientes pendientes
+
+Show only patients assigned to that professional.
+
+Crear nuevo turno
+
+Campos:
+
+Nombre del paciente
+
+Cédula
+
+Motivo
+
+Profesional (dropdown)
+
+Botón:
+
+"Llamar siguiente paciente"
+
+When pressed:
+
+Moves patient to atendidos
+
+Sends update to waiting room screen
+
+Triggers sound + voice
+
+3️⃣ PANTALLA DE SALA DE ESPERA
+
+Route: /sala-espera
+
+Must include:
+
+🔵 Turno Actual
+
+Show:
+
+Nombre del paciente
+
+Consultorio o profesional
+
+Texto grande y claro
+
+🟡 Próximos en espera
+
+List next 3 patients
+
+🟢 Atendidos
+
+List last 3 attended
+
+🔊 SOUND + VOICE REQUIREMENT
+
+When a patient is called:
+
+Play notification sound
+
+Use browser Text-to-Speech (Web Speech API)
+
+Voice must say in Spanish:
+
+"Paciente [Nombre], por favor pasar al consultorio [Número] con el profesional correspondiente."
+
+If Web Speech API is available, use Spanish voice (es-ES or es-LA).
+
+If voice not supported, log message but try to implement properly.
+
+DESIGN REQUIREMENTS
+
+Clean medical style
+
+Blue + white palette
+
+Professional appearance
+
+No ugly redesign
+
+Use cards and separation
+
+Responsive
+
+Suitable for fullscreen TV
+
+DATA MANAGEMENT
+
+In-memory state or local storage
+
+No production database needed
+
+Shared state between panel and sala-espera
+
+If possible implement real-time using simple state management.
+Do NOT over-engineer.
+
+ROUTES REQUIRED
+
+/login
+/panel
+/sala-espera
+
+Navigation must be simple.
+
+IMPORTANT
+
+This is a demo to sell to consultorios.
+
+Focus on:
+
+Visual impact
+
+Audio impact
+
+Simplicity
+
+Professionalism
+
+Do NOT add unnecessary features.
+Build MVP correctly structured.
+
+After completion, stop. We will refine later.
+
+END OF INSTRUCTIONS
